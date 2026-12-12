@@ -28,8 +28,8 @@
 
             <div class="contact-address mt-50">
                 <p><span>address:</span> Totsi, LOmé, TOGO</p>
-                <p><span>telephone:</span> +228 70878998</p>
-                <p><a href="mailto:contact@essence.com">habilletoibien2021@gmail.com</a></p>
+                <p><span>telephone:</span> +228 00 00 00 00</p>
+                <p><a href="mailto:contact@example.com">contact@example.com</a></p>
             </div>
         </div>
 

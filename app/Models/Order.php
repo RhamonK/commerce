@@ -12,7 +12,7 @@ class Order extends Model
 {
     use HasFactory;
 
-    protected $guarded = [];
+    protected $fillable = ['order_number', 'status', 'shipped_at'];
     
     public function user(): BelongsTo
     {
