@@ -12,7 +12,7 @@ class post extends Model
 {
     use HasFactory;
 
-    protected $guarded = [];
+    protected $fillable = ['title', 'content', 'image'];
     use AsSource, Filterable, Attachable;
 
 }

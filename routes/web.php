@@ -38,7 +38,8 @@ Route::get('/contact', function () {
 Route::get('checkout', [CheckoutController::class, 'create'])
     ->name('checkout.create');
 Route::post('paymentIntent', [CheckoutController::class, 'paymentIntent'])
-    ->name('checkout.paymentIntent');
+    ->name('checkout.paymentIntent')
+    ->middleware('auth');
 Route::resource('products', ProductController::class);
 
 Route::resource('posts', PostController::class);
@@ -46,11 +47,11 @@ Route::resource('posts', PostController::class);
 Route::get('shoppingCart', [CartController::class, 'index'])
     ->name('cart.index');
 
-Route::resource('orders', OrderController::class);
+Route::resource('orders', OrderController::class)->middleware('auth');
 
 Route::get('/clear', function () {
     \Cart::session(auth()->user()->id)->clear();
-});
+})->middleware('auth');
 
 Route::get('/dashboard', function () {
     $orders = auth()->user()->orders;
